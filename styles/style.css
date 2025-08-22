@@ -1,0 +1,125 @@
+ body, html{
+    margin: 0;
+    padding: 0;
+ }
+ ul li {
+    display: inline-block;
+    margin-right: 10px;
+ }
+ header {
+    top: 0;
+ }
+ #nav_bar {
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    
+ }
+ #logo {
+    padding-right: 150px;
+ }
+ a{
+    text-decoration: none;
+    color: brown;
+    transition: color 0.3s ease;
+ }
+ a:hover {
+    color:azure;
+ }
+ a:active {
+    color: azure;
+    background-color: cornflowerblue;
+ }
+ a:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px;
+ }
+ #landing {
+    margin-top: 70px;
+    background-image: url('../images/landing.jpg.jpg');
+    height: 500px;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-size: cover;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+ }
+ #landing1 {
+    padding-top:70px;
+    font-size: 50px;
+    color: azure;
+ }
+ #landing2 {
+    color:azure;
+ }
+ .btn {
+    background-color: azure;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    color: brown;
+ }
+ 
+.btn:hover{
+    color:black;
+ }
+ .btn:active{
+    color: azure;
+    background-color: cornflowerblue;
+ }
+ 
+#after_landing {
+    top: 0;
+    font-size: 20px;
+    background-color: brown;
+}
+#image1, #image2, #image3, #image4, #image5, #image6, #image7 {
+    height: 250px;
+    width: 250px
+}
+#image8{
+    height: 250px;
+    width: 400px;
+}
+#container{
+    text-align: center;
+}
+.list{
+    font-size: 30px;
+}
+#contact {
+    background-color: azure;
+    font-size: 20px;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
+footer{
+    background-color: black;
+}
+.foot, #footer {
+    display: block;
+}
+.service{
+   padding: 10px;
+   font-size: 20px;
+}
+
+
+footer {
+   display: flex;
+   justify-content: space-between;
+}
+#ffoot {
+   color: azure;
+   display: flex;
+   justify-content: center;
+
+}
