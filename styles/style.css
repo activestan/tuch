@@ -4,7 +4,7 @@
  }
  ul li {
     display: inline-block;
-    margin-right: 10px;
+    
  }
  header {
     top: 0;
@@ -19,7 +19,7 @@
     
  }
  #logo {
-    padding-right: 150px;
+    padding-right: 20%;
  }
  a{
     text-decoration: none;
@@ -85,7 +85,7 @@
 }
 #image8{
     height: 250px;
-    width: 400px;
+    width: 250px;
 }
 #container{
     text-align: center;
@@ -121,5 +121,6 @@ footer {
    color: azure;
    display: flex;
    justify-content: center;
+
 
 }
